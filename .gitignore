@@ -1,0 +1,37 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Build output
+bin/
+dist/
+build/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories (optional, kalau tidak pakai vendoring)
+vendor/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Test output
+*.test
+coverage.out
