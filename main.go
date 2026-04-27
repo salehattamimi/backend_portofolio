@@ -13,6 +13,7 @@ func main() {
 	config.DB.AutoMigrate(
 		&models.Stack{},
 		&models.Project{},
+		&models.User{},
 	)
 	routes.SetupRoutes(app)
 
